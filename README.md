@@ -9,3 +9,4 @@ DESKTOP <br> <br>
 <img src="https://raw.githubusercontent.com/EvertonBarlette/Landing-page-GTA/821259304ee9705dffe9653e503f2c2f33b6c077/img/desktop.png">
 <div align="center"><span>MOBILE</span></div> <br> <br>
 <div align="center"><img  src="https://github.com/EvertonBarlette/Landing-page-GTA/blob/main/img/mobile.png?raw=true"/></div>  
+Deploy :globe_with_meridians: <a href="https://evertonbarlette.github.io/Landing-page-GTA/">https://evertonbarlette.github.io/Landing-page-GTA/</a>
